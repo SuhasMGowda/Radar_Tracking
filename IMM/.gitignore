@@ -1,0 +1,51 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled Python / extensions
+*.so
+*.pyd
+*.dll
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+imm_env/
+
+# Build / distribution folders
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+*.zip
+
+# PyInstaller
+*.spec
+*.manifest
+
+# Project outputs
+outputs/
+logs/
+tmp/
+temp/
+
+# Data files (optional – if large datasets)
+datasets/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env

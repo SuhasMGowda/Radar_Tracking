@@ -1,0 +1,7 @@
+﻿PySide6>=6.7
+matplotlib>=3.8
+numpy>=1.24
+torch>=2.0
+plotly>=5.18
+PyQt5>=5.15
+PyQtWebEngine>=5.15
