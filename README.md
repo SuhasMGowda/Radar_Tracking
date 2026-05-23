@@ -276,6 +276,3 @@ Guided by:
 # License
 
 This project is intended for academic and research purposes only.
-
-```
-```
