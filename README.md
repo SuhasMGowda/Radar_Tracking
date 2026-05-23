@@ -1,16 +1,8 @@
-````md
 # KFFLSTM-Based Radar Tracking System
 
 A hybrid radar trajectory tracking framework integrating **Differentiable Kalman Filtering** with **LSTM-based adaptive learning** for accurate target state estimation under noisy and nonlinear radar measurement conditions.
 
 Developed during a Project Internship at **LRDE, DRDO**, the system focuses on adaptive radar tracking, covariance learning, nonlinear trajectory estimation, and real-time trajectory visualization.
-
----
-
-# Repository
-
-GitHub Repository:  
-https://github.com/SuhasMGowda/Radar_Tracking
 
 ---
 
